@@ -1,0 +1,64 @@
+{
+  "defaults": {
+    "environment": "Dev",
+    "clientId": null
+  },
+  "models": {
+    "repairs": {
+      "clientId": "PS12999ACCUSERV",
+      "workspace": "AccuServ",
+      "dataset": "AccuServ Repairs"
+    },
+    "residential": {
+      "clientId": "PS12999",
+      "workspace": "PMX",
+      "dataset": "Residential Data Model"
+    },
+    "commercial": {
+      "clientId": "PS12999",
+      "workspace": "PMX",
+      "dataset": "Commercial Data Model"
+    },
+    "financial": {
+      "clientId": "PS12999",
+      "workspace": "PMX",
+      "dataset": "Financial Data Model"
+    },
+    "evolution": {
+      "clientId": "PS12999EVOLUTION",
+      "workspace": "Evolution",
+      "dataset": "Evolution Data Model"
+    }
+  },
+  "environments": {
+    "Dev": {
+      "uiBaseUrl": "https://dev.agoraintelligence.devtest.mrisoftware.com/",
+      "apiBaseUrl": "https://dev-api.agoraintelligence.devtest.mrisoftware.com",
+      "swaggerUrl": "https://dev-api.agoraintelligence.devtest.mrisoftware.com/api/docs",
+      "personas": [
+        "qa-analyst"
+      ]
+    }
+  },
+  "jira": {
+    "siteUrl": "https://mripride.atlassian.net/",
+    "projectKey": null,
+    "testAssigneeAccountId": null,
+    "testAssigneeEmail": null,
+    "testPriority": "P2",
+    "testReadyStatus": "Test Ready",
+    "storyApprovalStatus": "Approval",
+    "testExecutionIssueType": "Test Execution",
+    "requirementLinkType": null,
+    "requirementLinkDirection": null,
+    "connection": "authenticated Atlassian MCP"
+  },
+  "xray": {
+    "region": null,
+    "clientIdEnv": "XRAY_CLIENT_ID",
+    "clientSecretEnv": "XRAY_CLIENT_SECRET",
+    "envFile": null,
+    "workflowRepo": null,
+    "workflowScript": "scripts/xray/xray-workflow.ts"
+  }
+}

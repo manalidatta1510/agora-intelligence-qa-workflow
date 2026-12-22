@@ -1,0 +1,27 @@
+# --- Secrets and personal config (never commit) ---
+.env
+.env.*
+!.env.example
+qa/config.json
+.claude/settings.local.json
+
+# --- Product source code: separate repos, not part of this QA repo ---
+Agora_Intelligence_Agents/
+MRI.Agora.Portal/
+
+# --- Generated run output (evidence may contain app data) ---
+qa/reports/
+reports/
+.playwright-mcp/
+Claude outputs/
+/*.png
+
+# --- OS / editor / tooling noise ---
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# --- Not shared in this repo ---
+qa/features/
+.github/
